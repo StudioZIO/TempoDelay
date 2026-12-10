@@ -4,17 +4,16 @@ import { Section } from './Section';
  * Every value below is restated from a fact the repository already asserts
  * (JSON-LD, the APVTS parameter manifest or the release metadata) -- with one
  * exception: the Windows row is a scope decision by the owner, not something
- * the code can corroborate. It follows the hub, which states for the whole
- * catalog that no Windows or Linux builds are currently planned. This row
- * used to read "planned, no date announced" and contradicted that; a visitor
- * comparing the two pages could not tell which one to believe.
+ * the code can corroborate. It matches the "Download for Windows · Planned
+ * for 2027" button and the hub's platform statement (owner's call,
+ * 10 December 2026).
  */
 const SPECIFICATION: { key: string; value: string }[] = [
   { key: 'Release', value: '4.0.3 (Schema 8)' },
   { key: 'Formats', value: 'Audio Unit (AUv2), VST3, AAX, Standalone' },
   { key: 'Price', value: 'Free' },
   { key: 'Platform', value: 'macOS 12+, Apple Silicon (arm64)' },
-  { key: 'Windows', value: 'No build; none currently planned' },
+  { key: 'Windows', value: 'Planned for 2027' },
   { key: 'Automatable parameters', value: '32 APVTS parameters' },
   { key: 'Sample rate', value: '44.1 – 192 kHz' },
   { key: 'Reported latency', value: '0 samples' },
