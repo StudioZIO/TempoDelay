@@ -28,7 +28,7 @@ export const SiteHeader = () => (
           box, so a visitor moving between the properties sees one header. */}
       <Logo />
 
-      <nav className="nav-links" aria-label="StudioZIO properties">
+      <nav className="nav-links" aria-label="Primary">
         <ul>{navItems()}</ul>
       </nav>
 
@@ -39,7 +39,7 @@ export const SiteHeader = () => (
           <span className="open" aria-hidden="true">≡</span>
           <span className="shut" aria-hidden="true">×</span>
         </summary>
-        <nav className="panel" id="compact-menu" aria-label="StudioZIO properties, compact menu">
+        <nav className="panel" id="compact-menu" aria-label="Primary, compact menu">
           <HeaderSearch variant="panel" />
           <ul>{navItems()}</ul>
         </nav>

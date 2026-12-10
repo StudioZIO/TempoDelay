@@ -365,8 +365,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   margin-top: 2.25rem;
+}
+.hero-actions .btn,
+.hero-actions .btn-primary {
+  min-height: 48px;
+  padding: 0.7rem 1.05rem;
+  font-size: 1rem;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 /* 56px technical grid — hero backdrops only */
@@ -437,8 +445,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-disabled,
 .btn-disabled:hover {
   color: var(--muted-foreground);
+  background: var(--surface-raised);
   border-color: var(--border);
-  opacity: 0.55;
+  opacity: 0.75;
   cursor: not-allowed;
   pointer-events: none;
 }
@@ -460,7 +469,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: 6px;
   background: var(--surface-raised);
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -551,7 +560,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   font-variant-numeric: tabular-nums;
 }
 .claim-readout dt {
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -574,7 +583,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .spec-grid > div { background: var(--surface-raised); padding: 1.35rem 1.5rem; }
 .spec-grid dt {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -625,7 +634,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   justify-content: space-between;
   gap: 0.6rem;
   font-family: var(--font-mono);
-  font-size: 0.5312rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -644,7 +653,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 }
 .rail .st .k {
   font-family: var(--font-mono);
-  font-size: 0.4688rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -656,7 +665,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   font-family: var(--font-mono);
   /* Sized so the longest shipped value -- "Digital" -- fits a cell at the
      hero panel's narrowest column rather than ellipsing. */
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   color: var(--foreground);
   white-space: nowrap;
   overflow: hidden;
@@ -677,8 +686,8 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
    headline -- locked to the host grid -- is what the motion demonstrates. */
 .grid-pulse { border: 1px solid var(--hairline); border-radius: 8px; background: var(--surface-control); padding: 0.85rem 0.9rem; display: grid; gap: 0.6rem; }
 .gp-head, .gp-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; font-family: var(--font-mono); color: var(--muted-foreground); }
-.gp-head { font-size: 0.5312rem; letter-spacing: 0.16em; text-transform: uppercase; }
-.gp-foot { font-size: 0.5625rem; }
+.gp-head { font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.gp-foot { font-size: 0.6875rem; }
 .gp-foot b { color: var(--foreground); font-weight: 500; }
 .gp-track { position: relative; height: 30px; border-radius: 5px; background: color-mix(in oklab, var(--foreground) 5%, transparent); overflow: hidden; }
 .gp-track .beat { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--hairline); }
@@ -709,7 +718,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   justify-content: space-between;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.5312rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -763,7 +772,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .form-row { display: grid; gap: 0.4rem; align-content: start; }
 .form-label {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -813,7 +822,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .form-check .req {
   margin-left: 0.4rem;
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--primary-text);
@@ -869,7 +878,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .notice-warn .notice-label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -894,7 +903,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   justify-content: space-between;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -947,7 +956,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .param-row .p-name { font-family: var(--font-display); font-weight: 600; font-size: 0.9375rem; letter-spacing: -0.01em; }
 .param-row .p-id, .param-id {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.06em;
   color: var(--muted-foreground);
 }
@@ -964,7 +973,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .inspector .value-box .v { font-family: var(--font-mono); font-size: 1.125rem; color: var(--primary); }
 .inspector h4 {
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -993,27 +1002,31 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .kvr-link {
   display: inline-grid;
   place-items: center;
-  width: 42px;
+  width: auto;
+  min-width: 42px;
   height: 36px;
+  padding-inline: 0.45rem;
   color: var(--muted-foreground);
   border: 1px solid var(--hairline);
   border-radius: 8px;
   transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
 }
-.kvr-link svg { width: 28px; height: 18px; }
+.kvr-link svg { width: auto; height: 18px; }
 .kvr-link:hover, .kvr-link:focus-visible { color: var(--foreground); border-color: var(--border); }
-.site-footer nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.site-footer nav { min-width: 0; overflow-x: auto; }
+.site-footer nav ul { display: flex; flex-wrap: nowrap; gap: 0.65rem; width: max-content; }
 .site-footer nav a {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.18em;
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted-foreground);
   display: inline-block;
   padding-block: 0.6rem;
+  white-space: nowrap;
 }
 .site-footer nav a:hover, .site-footer nav a:focus-visible { color: var(--foreground); }
-.site-footer .copy { font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.1em; color: var(--muted-foreground); }
+.site-footer .copy { font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.1em; color: var(--muted-foreground); }
 
 /* ---------- consent banner ----------------------------------------------
    Shared with the Hub and Mastering Suite. It is a fixed consent layer, so
@@ -1052,11 +1065,13 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
   background: none;
   cursor: pointer;
   font-family: var(--font-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.18em;
+  font-size: 0.6875rem;
+  line-height: inherit;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted-foreground);
   padding: 0.6rem 0;
+  white-space: nowrap;
 }
 .consent-reopen:hover, .consent-reopen:focus-visible { color: var(--foreground); }
 
@@ -1158,7 +1173,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 }
 .audio-demo-state {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -1197,7 +1212,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .audio-demo-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 0.5rem; }
 .audio-demo-caption {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -1236,7 +1251,7 @@ button.chip[aria-pressed="true"], button.chip[aria-selected="true"] {
 .plugin-shot-name {
   margin-left: 0.4rem;
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted-foreground);

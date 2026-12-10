@@ -27,7 +27,7 @@ const updateConsent = (value: ConsentValue): void => {
     gtag('consent', 'update', {
       ad_storage: value,
       ad_user_data: value,
-      ad_personalization: value,
+      ad_personalization: 'denied',
       analytics_storage: value,
     });
   }
@@ -83,9 +83,10 @@ export const CookieConsentProvider = ({ children }: PropsWithChildren) => {
         <div className="consent-banner" role="region" aria-label="Cookie preference">
           <div className="consent-inner">
             <p className="consent-text">
-              This site uses Google Analytics to count visits and to measure which ads bring
-              people here. You are not added to an advertising audience, and no profile is
-              built about you.
+              This site uses Google Analytics cookies to count visits and to measure which ads bring
+              people here. Ad personalisation stays switched off, so you are not added to an
+              advertising audience.{' '}
+              <a href="https://www.studiozio.tech/privacy/">Privacy policy</a>
             </p>
             <div className="consent-actions">
               <button
