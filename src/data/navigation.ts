@@ -45,11 +45,17 @@ export const FOOTER_LINKS: NavLink[] = [
   { label: 'Notes', href: `${HUB}/notes/` },
   { label: 'Contact', href: `${HUB}/contact/` },
   { label: 'Press kit', href: `${HUB}/press/` },
+  { label: 'Early Access', href: `${HUB}/early-access/` },
+  { label: 'Privacy', href: `${HUB}/privacy/` },
+  { label: 'Patreon', href: 'https://patreon.com/StudioZIO' },
   { label: 'ZIO', href: 'https://zio-audio.vercel.app/' }
 ];
 
 export const MASTERING_SUITE_URL = 'https://studioziomasteringsuite.vercel.app/';
+export const YOUTUBE_URL = 'https://www.youtube.com/@StudioZIO-plugins';
 export const INSTAGRAM_URL = 'https://www.instagram.com/studio_zio_plugin/';
+export const KVR_MASTERING_URL =
+  'https://www.kvraudio.com/product/studiozio-mastering-suite-by-studiozio';
 export const KVR_TEMPO_DELAY_URL =
   'https://www.kvraudio.com/product/studiozio-tempo-delay-by-studiozio';
 
