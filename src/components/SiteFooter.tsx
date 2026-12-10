@@ -16,6 +16,7 @@ export const SiteFooter = () => {
       <div className="shell inner">
         <div className="footer-brand">
           <Logo size="sm" />
+          <div className="footer-tools">
           <a
             className="social-link"
             href={YOUTUBE_URL}
@@ -65,6 +66,7 @@ export const SiteFooter = () => {
               <text x="2" y="16" fill="currentColor" fontFamily="monospace" fontSize="12" fontWeight="700" letterSpacing="0.5">KVR·TD</text>
             </svg>
           </a>
+          </div>
         </div>
 
         <nav aria-label="Footer">
