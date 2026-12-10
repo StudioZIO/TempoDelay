@@ -2,6 +2,7 @@ import { Chip } from './Chip';
 import { TempoDelayMock } from './TempoDelayMock';
 import { MACOS_DOWNLOAD_URL } from '../data/navigation';
 import { track } from '../analytics';
+import { WindowsPlanned } from './WindowsPlanned';
 
 /* The hero arrives rather than appearing. The core system specifies `rise` at
    0.7s with a 60ms stagger per hero item, and the hub and Mastering Suite both
@@ -35,6 +36,7 @@ export const Hero = () => (
             >
               Download for macOS
             </a>
+            <WindowsPlanned />
             <a className="btn" href="#simulator">
               See the routing
             </a>

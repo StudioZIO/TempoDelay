@@ -2,6 +2,7 @@ import { Chip } from './Chip';
 import { MACOS_DOWNLOAD_URL, MASTERING_SUITE_URL } from '../data/navigation';
 import { track } from '../analytics';
 import { EarlyAccessSignup } from './EarlyAccessSignup';
+import { WindowsPlanned } from './WindowsPlanned';
 
 const MACOS_SHA256 =
   '6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330';
@@ -41,6 +42,7 @@ export const Download = () => (
           >
             Download for macOS
           </a>
+          <WindowsPlanned />
           <a className="btn" href="#install">
             Installation guide
           </a>
