@@ -5,7 +5,7 @@ import { EarlyAccessSignup } from './EarlyAccessSignup';
 import { WindowsPlanned } from './WindowsPlanned';
 
 const MACOS_SHA256 =
-  '6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330';
+  '966e033790497eb410230b75eb9365060a3acbeb00fd003a7e5eb16fccd98a16';
 
 export const Download = () => (
   <section id="download" className="section scroll-mt-24" aria-labelledby="download-title">

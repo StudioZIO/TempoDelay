@@ -8,7 +8,7 @@ import { Section } from './Section';
  *
  * Every path below is read from the frozen release artifact, not written from
  * memory: StudioZIOTempoDelay-v4.0.3-macOS-arm64.pkg, release
- * tempo-delay-v4.0.3, SHA-256 6ba310fa…0330. Its Distribution
+ * tempo-delay-v4.0.3, SHA-256 966e0337…8a16. Its Distribution
  * declares four components, hostArchitectures="arm64" and macOS 12.0 minimum;
  * each component's PackageInfo install-location and payload bundle name give
  * the destinations. They match release-truth/tempo-delay-4.0.3.yaml in
