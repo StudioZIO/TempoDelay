@@ -1259,6 +1259,24 @@ const verifyOutput = async (requestedDirectory) => {
     fail('GA4_EXACTNESS', `debug_mode is switched on outside the opt-in guard, so every real visitor would be reported as debug traffic: ${line.trim()}`);
   }
 
+  /* The banner and the privacy policy both say ad personalisation is always
+     off, so no consent call may set it to anything but 'denied'. And
+     traffic_type marks a visit as the owner's, which the property's data
+     filter then drops for good: set outside its guard, it would delete real
+     visitors from the reports. */
+  for (const [name, source] of [['inline initializer', gaInitializer]]) {
+    const lines = source.split('\n');
+    if (!lines.some((line) => line.includes('ad_personalization:'))) fail('GA4_EXACTNESS', `${name}: no longer states ad_personalization`);
+    for (const line of lines) {
+      if (line.includes('ad_personalization:') && !line.includes("ad_personalization: 'denied'")) {
+        fail('GA4_EXACTNESS', `${name}: ad personalisation must stay off: ${line.trim()}`);
+      }
+      if (/traffic_type\s*[:=]/.test(line) && !line.includes('if (studioZioInternal)')) {
+        fail('GA4_EXACTNESS', `${name}: traffic_type is set outside the opt-in guard, so real visitors would be filtered out: ${line.trim()}`);
+      }
+    }
+  }
+
   /* The parameter reference has to agree with the plug-in it documents.
      It did not: every one of its 32 parameter ids was invented, 18 of 32
      carried a wrong range or default, both note-division lists were in reverse

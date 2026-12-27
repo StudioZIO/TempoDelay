@@ -154,6 +154,14 @@ again; reporting separates the surfaces by the Hostname dimension:
    `ad_storage` consent. The sentence must keep matching the property's actual
    settings; if remarketing is ever switched on, this line changes with it.
 
+6. `ad_personalization` is `denied` everywhere, in every region and after
+   Accept, because the copy in point 5 promises it. Each site's validator
+   rejects any other value.
+7. `?_int=1` marks a browser as the owner's (`studiozio-internal` in local
+   storage) and `?_int=0` unmarks it. A marked browser sends
+   `traffic_type: internal`, which the property's "Internal Traffic" data
+   filter excludes. The mark is per site, so set it once on each.
+
 Tempo Delay implements the same contract in its React/Vite bundle rather than
 adding a second executable page script. This preserves the Tempo output
 contract: one fingerprinted first-party module, one Google tag, and one inline
